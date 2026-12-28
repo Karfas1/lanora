@@ -1,276 +1,686 @@
-﻿<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <title>Lanora - Sweet Memories</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <!-- Shared SVG symbols -->
-    <svg
-      width="0"
-      height="0"
-      style="position: absolute"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <defs>
-        <symbol id="wordmark" viewBox="0 0 196 40">
-          <g
-            fill="none"
-            stroke="currentColor"
-            stroke-width="5.5"
-            stroke-linejoin="miter"
-            stroke-linecap="butt"
-          >
-            <path d="M5 3 V37 H23" />
-            <path d="M30 37 L43 3 L56 37 M34.5 27 H51.5" />
-            <path d="M67 37 V3 L88 37 V3" />
-            <circle cx="108" cy="20" r="14.5" />
-            <path d="M93.5 26 H122.5" stroke-width="4.5" />
-            <path
-              d="M134 37 V3 H146 A8.5 8.5 0 0 1 146 20 H134 M146 20 L158 37"
-            />
-            <path d="M166 37 L179 3 L192 37 M170.5 27 H187.5" />
-          </g>
-        </symbol>
-        <symbol id="i-instagram" viewBox="0 0 24 24">
-          <g fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="3" y="3" width="18" height="18" rx="5" />
-            <circle cx="12" cy="12" r="4" />
-          </g>
-          <circle cx="17.3" cy="6.7" r="1.3" fill="currentColor" />
-        </symbol>
-        <symbol id="i-whatsapp" viewBox="0 0 24 24">
-          <g
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linejoin="round"
-          >
-            <path d="M3.5 20.5l1.3-4.5A8.5 8.5 0 1 1 8.2 19.3z" />
-          </g>
-          <path
-            d="M9 8.2c-.4 1.2 0 2.6 1.4 4.1 1.5 1.5 3 2.2 4.2 1.8l.9-1c.1-.2 0-.4-.2-.5l-1.5-.7c-.2-.1-.4 0-.5.1l-.5.6c-1-.4-1.9-1.3-2.3-2.3l.6-.5c.2-.1.2-.3.1-.5l-.7-1.5c-.1-.2-.3-.3-.5-.2z"
-            fill="currentColor"
-          />
-        </symbol>
-        <symbol id="i-pin" viewBox="0 0 24 24">
-          <g fill="none" stroke="currentColor" stroke-width="2">
-            <path
-              d="M12 21.5c-4-4.4-6.5-7.8-6.5-11.2a6.5 6.5 0 0 1 13 0c0 3.400-2.500 6.800-6.500 11.200z"
-            />
-            <circle cx="12" cy="10" r="2.500" />
-          </g>
-        </symbol>
-        <symbol id="i-cart" viewBox="0 0 24 24">
-          <g
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path
-              d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"
-            />
-            <circle cx="10" cy="21" r="1" />
-            <circle cx="18" cy="21" r="1" />
-          </g>
-        </symbol>
-        <symbol id="i-menu" viewBox="0 0 24 24">
-          <path
-            d="M4 7h16M4 12h16M4 17h16"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            fill="none"
-          />
-        </symbol>
-        <symbol id="i-close" viewBox="0 0 24 24">
-          <path
-            d="M5 5l14 14M19 5L5 19"
-            stroke="currentColor"
-            stroke-width="3"
-            stroke-linecap="square"
-            fill="none"
-          />
-        </symbol>
-        <symbol id="i-arrow-r" viewBox="0 0 24 24">
-          <g
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <circle cx="12" cy="12" r="9.5" />
-            <path d="M8 12h8M12.500 8.500L16 12l-3.500 3.500" />
-          </g>
-        </symbol>
-        <symbol id="i-arrow-l" viewBox="0 0 24 24">
-          <g
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <circle cx="12" cy="12" r="9.5" />
-            <path d="M16 12H8M11.500 8.500L8 12l3.500 3.500" />
-          </g>
-        </symbol>
-      </defs>
-    </svg>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanora — Coffee • Gelato • Desserts, Kénitra</title>
+<meta name="claude:search" content="A mobile-first website and digital menu for a coffee, gelato and dessert house, in French and English. Guests browse every category with product photos on white and prices, pick gelato flavours for each scoop (doubles allowed), choose options like gelato on crêpes or a tart size, see a sticky order bar, choose a milk and a flavour syrup for coffee and matcha, get drink suggestions with desserts, add items to an order list to show the waiter, book a birthday on WhatsApp and find opening hours and the address. Styled like the printed menu: white pages, black grotesk type, centred names and prices, a soft pink note tape.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#ffffff;--ink:#141414;--mute:#5f5c57;--line:#e8e5e0;--soft:#f5f3ef;--tile:#ffffff;--pink:#f6cdd5;--pinkink:#3a1f25}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:122px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Host Grotesk","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #d9798c;outline-offset:3px}
+.band{padding-block:clamp(36px,6vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin-inline:auto}
+h2{font-size:clamp(30px,6vw,46px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0 0 6px;text-transform:uppercase}
+.sub{color:var(--mute);margin:0 0 26px;font-size:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
 
-    <header class="site-header">
-      <a class="logo-link" href="#/" aria-label="Lanora home">
-        <img src="Images/lanorablack@4x-8.png" alt="Lanora" />
-      </a>
-
-      <div class="header-actions">
-        <button
-          class="cart-toggle"
-          id="openCart"
-          type="button"
-          aria-haspopup="dialog"
-          aria-controls="cartDialog"
-          aria-label="Open cart"
-        >
-          <svg aria-hidden="true"><use href="#i-cart" /></svg>
-          <span class="cart-count" id="cartCount">0</span>
-        </button>
-        <div class="lang-toggle" aria-label="Language selector">
-          <button
-            class="lang-btn is-active"
-            type="button"
-            data-lang="fr"
-            aria-pressed="true"
-          >
-            <span class="lang-full">Français</span>
-            <span class="lang-abbr" aria-hidden="true">FR</span>
-          </button>
-          <button
-            class="lang-btn"
-            type="button"
-            data-lang="en"
-            aria-pressed="false"
-          >
-            <span class="lang-full">English</span>
-            <span class="lang-abbr" aria-hidden="true">EN</span>
-          </button>
-        </div>
-
-        <button
-          class="icon-btn"
-          id="openMenu"
-          aria-label="Open menu"
-          aria-haspopup="dialog"
-          aria-controls="overlay"
-        >
-          <svg><use href="#i-menu" /></svg>
-        </button>
+<style>
+.top{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px;padding-inline:max(5vw,16px);max-width:1280px;margin-inline:auto}
+.logo{height:22px;width:auto}
+.acts{display:flex;align-items:center;gap:8px}
+.lang{display:flex;background:var(--soft);border-radius:99px;padding:3px}
+.lang button{border:0;background:none;border-radius:99px;min-width:44px;height:38px;font-size:13px;font-weight:700}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ordbtn{display:flex;align-items:center;gap:8px;height:44px;padding:0 16px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px}
+.ordbtn span{white-space:nowrap}
+@media(max-width:430px){.ordbtn span{display:none}.ordbtn{padding:0 12px}}
+.ordbtn b{background:var(--pink);color:var(--pinkink);border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.cats{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px) 10px;max-width:1280px;margin-inline:auto;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:9px 14px;border-radius:99px;border:1px solid var(--line);min-height:40px}
+.cats a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.view{display:none}
+body[data-v=links] #vLinks,body[data-v=site] #vSite,body[data-v=menu] #vMenu{display:block}
+body[data-v=links] .top{display:none}
+.cats{display:none}
+</style>
+<header class="top">
+  <div class="bar">
+    <a href="#/site" aria-label="Lanora — accueil"><img class="logo" src="png/logo.png" alt="Lanora" width="111" height="22"></a>
+    <div class="acts">
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" id="lfr" aria-pressed="true">FR</button>
+        <button type="button" id="len" aria-pressed="false">EN</button>
       </div>
-    </header>
-
-    <div
-      class="overlay"
-      id="overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Site menu"
-    >
-      <button class="icon-btn close" id="closeMenu" aria-label="Close menu">
-        <svg><use href="#i-close" /></svg>
-      </button>
-      <a class="logo logo-link" href="#/" aria-label="Lanora home">
-        <img src="Images/lanorablack@4x-8.png" alt="Lanora" />
-      </a>
-
-      <nav id="overlayNav" aria-label="Menu sections"></nav>
-
-      <div
-        class="lang-toggle overlay-lang-toggle"
-        aria-label="Language selector"
-      >
-        <button
-          class="lang-btn is-active"
-          type="button"
-          data-lang="fr"
-          aria-pressed="true"
-        >
-          <span class="lang-full">Français</span>
-          <span class="lang-abbr" aria-hidden="true">FR</span>
-        </button>
-        <button
-          class="lang-btn"
-          type="button"
-          data-lang="en"
-          aria-pressed="false"
-        >
-          <span class="lang-full">English</span>
-          <span class="lang-abbr" aria-hidden="true">EN</span>
-        </button>
-      </div>
-
-      <div class="socials" id="overlaySocials"></div>
+      <button type="button" class="ordbtn" id="openOrd" aria-haspopup="dialog" aria-label="Ma commande"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span data-t="order">Ma commande</span><b id="cnt">0</b></button>
     </div>
+  </div>
+  <nav class="cats" id="cats" aria-label="Menu"></nav>
+</header>
 
-    <main id="main" tabindex="-1"></main>
+<style>
+.lk{max-width:480px;margin:0 auto;padding:0 18px 40px}
+.lk .pic{margin:0 -18px;border-bottom:1px solid var(--line)}
+.lk .pic img{width:100%;height:auto}
+.lk .head{text-align:center;padding:22px 0 14px}
+.lk .head img{height:26px;width:auto;margin:0 auto 10px}
+.lk .head p{margin:0;color:var(--mute);font-size:15px}
+.lk .lang{width:max-content;margin:0 auto 18px}
+.lks{display:grid;gap:12px}
+.lks a{display:flex;align-items:center;gap:14px;min-height:60px;padding:0 18px;border:1.5px solid var(--ink);border-radius:99px;text-decoration:none;font-weight:700;font-size:16px;transition:transform .15s,background .15s}
+.lks a:hover{background:var(--soft)}
+.lks a:active{transform:scale(.98)}
+.lks a.main{background:var(--ink);color:#fff}
+.lks a.main:hover{background:#2a2a2a}
+.lks a.pk{background:var(--pink);border-color:var(--pink);color:var(--pinkink)}
+.lks svg{width:24px;height:24px;flex:none}
+.lks span{flex:1}
+.lks small{font-weight:500;color:var(--mute);font-size:13px}
+.lks a.main small{color:#cfcac2}.lks a.pk small{color:var(--pinkink)}
+.lkinfo{margin-top:22px;background:var(--soft);border-radius:14px;padding:14px 16px;text-align:center;font-size:14px;line-height:1.55}
+.lkinfo b{display:block;font-size:15px}
+.lkfoot{text-align:center;color:var(--mute);font-size:13px;margin-top:22px}
+</style>
+<div class="view" id="vLinks">
+ <div class="lk">
+  <div class="pic"><img src="png/cover.png" alt="Dessin au trait de l’intérieur du café Lanora" width="1000" height="1420" style="max-height:44vh;object-fit:cover;object-position:50% 38%"></div>
+  <div class="head"><img src="png/logo.png" alt="Lanora" width="130" height="26"><p data-t="lkTag">Café • Gelato • Desserts — Kénitra</p></div>
+  <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  <nav class="lks" aria-label="Liens Lanora">
+   <a class="main" href="#/menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6z M9 9h6 M9 13h6 M9 17h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg><span data-t="lkMenu">Notre menu</span><small data-t="lkMenuS">Photos · prix</small></a>
+   <a href="#/site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18 M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span data-t="lkSite">Notre site</span><small data-t="lkSiteS">L’histoire de Lanora</small></a>
+   <a class="pk" href="#/site/birthday"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21h16 M5 21v-8h14v8 M5 16c2 1 3-1 4.5-1s2.5 2 4.5 1 2.5-1 5 0 M12 13V9 M12 7.5c-1-1-1-2.5 0-3.5 1 1 1 2.5 0 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="bookBday">Réserver un anniversaire</span></a>
+   <a href="https://www.instagram.com/lanora.gelateria/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>Instagram</span><small>@lanora.gelateria</small></a>
+   <a href="https://www.tiktok.com/@lanora.gelateria"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5 M14 3c.4 2.6 2.2 4.4 5 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>TikTok</span><small>@lanora.gelateria</small></a>
+   <a href="https://wa.me/212665716500"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.5A8.5 8.5 0 1 1 8.2 19.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>WhatsApp</span><small>06 65 71 65 00</small></a>
+   <a href="https://www.google.com/maps/search/?api=1&amp;query=Lanora%20Ice%20Cream%20Kenitra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5c-4-4.4-6.5-7.8-6.5-11.2a6.5 6.5 0 0 1 13 0c0 3.4-2.5 6.8-6.5 11.2z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span data-t="lkMaps">Nous trouver</span><small>Google Maps</small></a>
+  </nav>
+  <div class="lkinfo"><b data-t="lkHours">Ouvert 11h – 22h</b><span data-t="lkClosed">Fermé le lundi</span> · <a href="tel:+212530570056">05 30 57 00 56</a></div>
+  <p class="lkfoot" data-t="foot">Fait avec passion. Partagé avec amour. Créé pour de doux souvenirs.</p>
+ </div>
+</div>
 
-    <dialog class="cart-dialog" id="cartDialog" aria-labelledby="cartTitle">
-      <div class="cart-panel">
-        <header class="cart-header">
-          <div>
-            <h2 id="cartTitle">Your order</h2>
-            <p class="cart-note" id="cartNote">
-              Show this list to your waiter.
-            </p>
-          </div>
-          <button
-            class="cart-close"
-            id="closeCart"
-            type="button"
-            aria-label="Close cart"
-          >
-            &times;
-          </button>
-        </header>
-        <div class="cart-items" id="cartItems"></div>
-        <div class="cart-summary">
-          <button class="cart-clear" id="clearCart" type="button">
-            Clear order
-          </button>
-        </div>
+<div class="view" id="vSite">
+<style>
+.vhero{position:relative;height:calc(100svh - 62px);min-height:520px;max-height:960px;overflow:hidden;background:#111;color:#fff}
+.vhero video,.vhero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vhero::after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.05) 35%,rgba(0,0,0,.72))}
+.vh-in{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 max(5vw,20px) calc(36px + env(safe-area-inset-bottom,0px));max-width:1180px;margin-inline:auto;display:flex;flex-direction:column;gap:14px}
+.vh-in .eb{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.vh-in h1{margin:0;font-size:clamp(38px,10vw,76px);line-height:.98;font-weight:800;letter-spacing:-.03em}
+.vh-in p{margin:0;font-size:17px;max-width:30em;opacity:.92}
+.vh-in .ctas{margin-top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;font-weight:700;text-decoration:none;border:0;font-size:16px}
+.btn.wl{background:#fff;color:var(--ink)}.btn.w{background:var(--ink);color:#fff}.btn.p{background:var(--pink);color:var(--pinkink)}.btn.gh{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.vplay{position:absolute;top:14px;right:14px;z-index:3;width:44px;height:44px;border-radius:99px;border:0;background:rgba(0,0,0,.45);color:#fff;display:grid;place-items:center}
+.story .in{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
+@media(min-width:860px){.story .in{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px}}
+.story .eb{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a3b4c;margin:0 0 10px}
+.story .pic{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;order:2;max-width:420px}
+@media(min-width:860px){.story .pic{order:0;max-width:none}}
+.story .pic img{max-height:520px;object-fit:cover;object-position:50% 35%}
+.story .pic img{width:100%;height:auto}
+.story .txt p{margin:0 0 16px;font-size:17px;line-height:1.65}
+.story .txt p:first-of-type{font-size:21px;line-height:1.45;font-weight:600}
+.story blockquote{margin:24px 0 0;padding:18px 20px;background:var(--pink);color:var(--pinkink);border-radius:16px;font-size:18px;font-weight:700;line-height:1.4}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:20px}
+.facts div{border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center}
+.facts b{display:block;font-size:22px;font-weight:800}
+.facts span{font-size:13px;color:var(--mute)}
+</style>
+<section class="vhero" id="home" aria-label="Lanora">
+ <img class="poster" src="png/hero_poster.jpg" alt="" aria-hidden="true">
+ <video id="hv" muted loop playsinline preload="auto" poster="png/hero_poster.jpg" aria-label="Un dessert Lanora à la noisette, découpé à la cuillère"><source src="png/hero.mp4" type="video/mp4"></video>
+ <button type="button" class="vplay" id="vplay" aria-label="Pause"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" id="vpi"><path d="M8 5v14 M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
+ <div class="vh-in">
+  <span class="eb" data-t="heroEb">Kénitra · depuis 2026</span>
+  <h1 data-t="heroT">Café • Gelato • Desserts</h1>
+  <p data-t="heroP">Gelato artisanal, pâtisseries faites maison et café de spécialité.</p>
+  <div class="ctas"><a class="btn wl" href="#/menu" data-t="seeMenu">Voir le menu</a><a class="btn gh" href="#/site/birthday" data-t="bookBday">Réserver un anniversaire</a></div>
+ </div>
+</section>
+<section class="band story" id="story">
+ <div class="in">
+  <div class="pic"><img src="png/cover.png" alt="Dessin au trait de l’intérieur du café Lanora" width="1000" height="1420" loading="lazy"></div>
+  <div class="txt">
+   <p class="eb" data-t="storyEb">Fondée en 2026 · Kénitra</p>
+   <h2 data-t="storyT">L’histoire de Lanora</h2>
+   <div id="storyP"></div>
+   <div class="facts"><div><b>2026</b><span data-t="fYear">Année de création</span></div><div><b data-t="fYearsV">2 ans</b><span data-t="fYears">de préparation</span></div><div><b>Nora</b><span data-t="fName">la fille des fondateurs</span></div></div>
+   <blockquote data-t="foot">Fait avec passion. Partagé avec amour. Créé pour de doux souvenirs.</blockquote>
+  </div>
+ </div>
+</section>
+
+
+
+<style>
+.bday{background:#fff;color:var(--ink);border-top:1px solid var(--line)}
+.cakes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:24px}
+.cakes div{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;aspect-ratio:4/5}
+.cakes img{width:100%;height:100%;object-fit:cover}
+.bgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media(min-width:860px){.bgrid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.bday ul{margin:10px 0 0;padding-left:20px;color:var(--ink)}
+.bday li{margin-bottom:6px}
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:22px 0}
+@media(min-width:600px){.prices{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.prices div{background:var(--soft);border-radius:14px;padding:14px 8px;text-align:center}
+.prices b{display:block;font-size:19px;font-weight:800;white-space:nowrap}
+.prices span{font-size:13px;color:var(--mute)}
+.wa{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:99px;background:var(--pink);color:var(--pinkink);font-weight:800;text-decoration:none}
+.small{font-size:13px;color:var(--mute);margin-top:10px}
+</style>
+<section class="band bday" id="birthday">
+  <div class="in">
+    <h2 data-t="bdayT">Fêtez votre anniversaire chez Lanora</h2>
+    <p class="sub" data-t="bdayS">Votre gâteau sur mesure : montrez-nous le modèle de vos rêves, nous le réalisons.</p>
+    <div class="bgrid">
+      <div class="cakes">
+        <div><img src="png/birthday_cake.png" alt="Gâteau d'anniversaire rouge à volants, framboises et rubans sur un pied en verre rose" loading="lazy"></div>
+        <div><img src="png/ice_cream_cake.png" alt="Gâteau glacé nappé, garni de fruits et de madeleines sur un pied en verre rose" loading="lazy"></div>
       </div>
-    </dialog>
-
-    <footer class="site-footer">
-      <div class="wrap">
-        <div class="footer-map">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3297.544463893633!2d-6.593556988045533!3d34.2601657729672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda759dbaf268b63%3A0x33d38a7b9de7fefd!2sLanora%20Ice%20Cream!5e0!3m2!1sfr!2sma!4v1790710222732!5m2!1sfr!2sma"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-          ></iframe>
+      <div>
+        <b data-t="toBook">Pour réserver</b>
+        <ul id="rules"></ul>
+        <div class="prices">
+          <div><b>200 DH</b><span data-t="p4">4 pers.</span></div>
+          <div><b>400 DH</b><span data-t="p8">8 pers.</span></div>
+          <div><b>500 DH</b><span data-t="p10">10 pers.</span></div>
+          <div><b>1000 DH</b><span data-t="p20">20 pers.</span></div>
         </div>
-        <div class="socials" id="footerSocials"></div>
+        <a class="wa" id="waBday" href="https://wa.me/212665716500"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.5A8.5 8.5 0 1 1 8.2 19.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span data-t="waBtn">Réserver sur WhatsApp</span></a>
+        <p class="small">WhatsApp : 06 65 71 65 00</p>
       </div>
-    </footer>
+    </div>
+  </div>
+</section>
 
-    <div id="custom-cursor" aria-hidden="true"></div>
+<style>
+.visit .vg{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:760px){.visit .vg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:0 0 8px;font-size:14px;text-transform:uppercase;color:var(--mute)}
+.card p{margin:0 0 4px;font-size:17px;font-weight:600}
+.card a.btn{margin-top:12px;background:var(--ink);color:var(--bg)}
+.hrs{display:grid;gap:4px;font-size:15px}
+.hrs div{display:flex;justify-content:space-between;gap:10px}
+.hrs .off{color:var(--mute)}
+.hrs .today{font-weight:800}
+.hstat{font-size:15px!important;margin:0 0 10px!important;color:#9a3b4c}
+.hstat.on{color:#1d6b3a}
+.sfoot{background:var(--ink);color:#f5f3ef;padding:44px max(5vw,16px) 28px}
+.fin{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
+@media(min-width:860px){.fin{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.fb{grid-column:1/-1}@media(min-width:860px){.fb{grid-column:auto}}
+.fb img{height:24px;width:auto;filter:invert(1);margin-bottom:12px}
+.fb p,.sfoot p{margin:0 0 6px;color:#bdb8b0;font-size:14px}
+.sfoot h3{margin:0 0 10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8f8a83}
+.sfoot a{display:block;text-decoration:none;font-size:15px;padding:5px 0;color:#f5f3ef}
+.fl2{max-width:1180px;margin:30px auto 0!important;padding-top:18px;border-top:1px solid #333;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px!important}
+</style>
+<section class="band visit" id="visit">
+  <div class="in">
+    <h2 data-t="visitT">Venir nous voir</h2>
+    <p class="sub" data-t="visitS">Lanora, Kénitra.</p>
+    <div class="vg">
+      <div class="card">
+        <h3 data-t="hours">Horaires</h3>
+        <p class="hstat" id="hstat"></p>
+        <div class="hrs" id="hrs"></div>
+      </div>
+      <div class="card">
+        <h3 data-t="where">Adresse</h3>
+        <p>Lanora Ice Cream</p>
+        <p style="font-weight:400;color:var(--mute)" data-t="city">Kénitra, Maroc</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Lanora%20Ice%20Cream%20Kenitra" data-t="maps">Ouvrir dans Google Maps</a>
+      </div>
+      <div class="card">
+        <h3 data-t="contact">Contact</h3>
+        <p><a href="tel:+212530570056">05 30 57 00 56</a></p>
+        <p><a href="https://wa.me/212665716500">WhatsApp 06 65 71 65 00</a></p>
+        <p>Instagram @lanora.gelateria</p>
+        <a class="btn" href="https://www.instagram.com/lanora.gelateria/">Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="sfoot">
+ <div class="fin">
+  <div class="fb"><img src="png/logo.png" alt="Lanora" width="120" height="24"><p data-t="footAbout">Café, gelato et desserts faits avec amour à Kénitra. Fondée en 2026.</p></div>
+  <div><h3 data-t="fExplore">Explorer</h3><a href="#/menu" data-t="lkMenu">Notre menu</a><a href="#/site/story" data-t="storyT">L’histoire de Lanora</a><a href="#/site/birthday" data-t="bookBday">Réserver un anniversaire</a><a href="#/site/visit" data-t="visitT">Venir nous voir</a></div>
+  <div><h3 data-t="fFollow">Suivez-nous</h3><a href="https://www.instagram.com/lanora.gelateria/">Instagram</a><a href="https://www.tiktok.com/@lanora.gelateria">TikTok</a><a href="https://wa.me/212665716500">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Lanora%20Ice%20Cream%20Kenitra">Google Maps</a></div>
+  <div><h3 data-t="hours">Horaires</h3><p data-t="hoursShort">Ouvert 11h–22h · Fermé le lundi</p><p><a href="tel:+212530570056">05 30 57 00 56</a></p></div>
+ </div>
+ <p class="fl2"><span>© 2026 Lanora · Kénitra</span><span data-t="foot">Fait avec passion. Partagé avec amour. Créé pour de doux souvenirs.</span></p>
+</footer>
+</div>
+<div class="view" id="vMenu">
+<style>
+.mh{padding:22px max(5vw,16px) 6px;max-width:1180px;margin-inline:auto}
+.crumb{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;color:var(--mute);min-height:44px}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:700px){.cgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cgrid a{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;background:#fff;transition:transform .15s}
+.cgrid a:active{transform:scale(.98)}
+.cgrid .im{aspect-ratio:1;display:grid;place-items:center;padding:10px;background:#fff}
+.cgrid .im img{width:100%;height:100%;object-fit:contain}
+.cgrid b{display:block;padding:0 14px;font-size:15px;line-height:1.2;text-transform:uppercase}
+.cgrid small{display:block;padding:4px 14px 14px;color:var(--mute);font-size:13px}
+.pager{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;max-width:1180px;margin:0 auto;padding:0 max(5vw,16px) 30px}
+.pager a{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 16px;border:1px solid var(--line);border-radius:16px;text-decoration:none}
+.pager a small{font-size:12px;color:var(--mute);font-weight:600}
+.pager a b{font-size:15px}
+.pager a.nx{text-align:right;background:var(--ink);color:#fff;border-color:var(--ink);grid-column:2}
+.pager a.nx small{color:#cfcac2}
+.mfoot{border-top:1px solid var(--line);padding:22px max(5vw,16px) 30px;text-align:center;font-size:13px;color:var(--mute)}
+.mfoot a{font-weight:700}
+</style>
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 8px;align-items:stretch}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.it{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
+.it .ph{width:100%;aspect-ratio:var(--ar,1);position:relative;margin-bottom:6px}
+.it .ph img{position:absolute;top:0;left:-10.56%;height:100%;width:109.15%;max-width:none;pointer-events:none}
+.it h3{margin:0;font-size:14px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+.it .pr{font-weight:800;font-size:15px}
+.it .ds{font-size:13px;color:var(--mute);line-height:1.35}
+.it .add{margin-top:auto}
+.it .ds{margin-bottom:8px}
+.it .pr{margin-bottom:8px}
+.add{margin-top:8px;min-height:40px;min-width:44px;padding:0 16px;border-radius:99px;border:1px solid var(--ink);background:none;font-size:14px;font-weight:700}
+.add.in{background:var(--ink);color:var(--bg)}
+.sec{border-top:1px solid var(--line)}
+.rows{display:grid;gap:0;max-width:760px}
+.row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.row .n{flex:1}
+.row .n b{display:block;font-size:15px;text-transform:uppercase}
+.row .n span{font-size:13px;color:var(--mute)}
+.row .pr{font-weight:800;white-space:nowrap}
+.tape{background:var(--pink);color:var(--pinkink);border-radius:6px;padding:16px 18px;margin-top:26px;text-align:center;font-size:14px;line-height:1.5;max-width:760px;margin-inline:auto}
+.tape b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
+.flv{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px;max-width:900px}
+.flv span{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:5px 11px}
+.split{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:center}
+@media(min-width:760px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
+.split .ph{background:var(--tile);border-radius:20px;overflow:hidden;max-width:300px;margin-inline:auto;width:100%}
+.sub2{font-size:18px;font-weight:800;text-transform:uppercase;margin:30px 0 4px}
+</style>
+<div id="mhome" class="band" style="padding-top:22px"><div class="in"><h2 data-t="ourMenu">Notre menu</h2><p class="sub" data-t="ourMenuS">Choisissez une catégorie. Ajoutez vos envies, puis montrez la liste au serveur.</p><div class="cgrid" id="cgrid"></div></div></div>
+<div id="mcat"><main id="menu"></main><nav class="pager" id="pager" aria-label="Catégories"></nav></div>
+<p class="mfoot"><span data-t="foot">Fait avec passion. Partagé avec amour. Créé pour de doux souvenirs.</span><br><a href="#/site" data-t="toSite">Découvrir Lanora</a> · <a href="#/" data-t="toLinks">Tous nos liens</a></p>
+</div>
 
-    <script src="script.js" defer></script>
-  </body>
+<style>
+dialog{border:0;padding:0;width:min(560px,100%);max-height:92vh;border-radius:22px 22px 0 0;margin:auto auto 0;background:var(--bg);color:var(--ink)}
+@media(min-width:700px){dialog{border-radius:22px;margin:auto}}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.dh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:20px 20px 10px}
+.dh h2{font-size:26px;margin:0}
+.dh p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.x{border:0;background:var(--soft);border-radius:99px;width:44px;height:44px;font-size:22px;flex:none}
+.ol{padding:0 20px;overflow:auto;max-height:52vh}
+.oi{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.oi .n{flex:1;font-weight:700;text-transform:uppercase;font-size:14px}
+.oi .n span{display:block;font-weight:500;text-transform:none;color:var(--mute);font-size:13px}
+.q{display:flex;align-items:center;gap:6px}
+.q button{width:40px;height:40px;border-radius:99px;border:1px solid var(--line);background:none;font-size:18px}
+.q b{min-width:20px;text-align:center}
+.da{display:flex;gap:10px;padding:0 20px 22px}
+.da button{flex:1;min-height:48px;border-radius:99px;font-weight:700;border:1px solid var(--ink);background:none}
+.da .big{background:var(--ink);color:var(--bg)}
+.da .wab{background:#25D366;border-color:#25D366;color:#fff}
+.empty{padding:30px 0;text-align:center;color:var(--mute)}
+.oi .n span{white-space:normal}
+.fl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:6px 20px 4px;max-height:52vh;overflow:auto}
+@media(min-width:520px){.fl{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fl button{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px 10px;border-radius:16px;border:1.5px solid var(--line);background:#fff;font-size:13px;font-weight:700;line-height:1.2;text-align:center}
+.fl button img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;margin-bottom:2px}
+.fl button small{font-size:11px;font-weight:700;color:#9a3b4c}
+.fl button[aria-pressed=true]{border-color:var(--ink);background:var(--soft)}
+.fl button i{position:absolute;top:6px;right:6px;min-width:26px;height:26px;padding:0 6px;border-radius:99px;background:var(--ink);color:#fff;font-style:normal;font-size:12px;font-weight:800;display:grid;place-items:center}
+.warn{margin:10px 20px 0;background:var(--pink);color:var(--pinkink);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600}
+.cntl{padding:0 20px;color:var(--mute);font-size:14px}
+.ml{display:grid;gap:8px;padding:6px 20px 0}
+.ml button{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 18px;border-radius:14px;border:1.5px solid var(--line);background:#fff;font-size:16px;font-weight:600;text-align:left}
+.ml button[aria-checked=true]{border-color:var(--ink);background:var(--soft)}
+.ml button span{color:var(--mute);font-weight:500;font-size:14px;margin-left:auto;padding-left:10px;white-space:nowrap}
+.ml button[aria-checked=true]::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--ink);margin-left:10px;flex:none}
+.sg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:6px 20px 0;max-height:56vh;overflow:auto}
+.sg>div{border:1px solid var(--line);border-radius:16px;padding:10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.sg .ph{width:100%;aspect-ratio:var(--ar,1);position:relative;margin-bottom:6px}
+.sg .ph img{position:absolute;top:0;height:100%;width:109.15%;max-width:none;pointer-events:none}
+.sg>div{overflow:hidden}
+.sg b{font-size:13px;text-transform:uppercase;line-height:1.2}
+.sg small{font-weight:800;font-size:14px}
+.sg button{margin-top:6px;min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--ink);background:none;font-weight:700;font-size:14px}
+@keyframes bump{0%{transform:scale(1)}30%{transform:scale(1.18)}60%{transform:scale(.95)}100%{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.7);background:#e85d78;color:#fff}100%{transform:scale(1)}}
+.ordbtn.bump{animation:bump .55s ease}
+.ordbtn.bump b{animation:pop .55s ease}
+.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,8px);background:var(--ink);color:#fff;border-radius:99px;padding:10px 18px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:40;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:35;display:none;align-items:center;gap:10px;padding:10px max(4vw,12px) calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(rgba(255,255,255,0),#fff 40%)}
+body[data-v=menu] .dock{display:flex}
+body[data-v=site] .dock.has{display:flex}body[data-v=site] .dock .dcat{display:none}
+.dock>*{box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.dcat{display:flex;align-items:center;gap:8px;min-height:54px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:#fff;font-weight:800;font-size:15px;flex:none}
+.dord{flex:1;display:flex;align-items:center;justify-content:space-between;gap:8px;white-space:nowrap;min-height:54px;padding:0 10px 0 18px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-weight:800;font-size:15px;max-width:520px;margin-inline:auto}
+.dord[hidden]{display:none}
+.dord b{background:var(--pink);color:var(--pinkink);border-radius:99px;min-width:28px;height:28px;display:grid;place-items:center;font-size:14px}
+.dwa{margin-left:auto;width:54px;height:54px;border-radius:99px;background:#25D366;color:#fff;display:grid;place-items:center;flex:none}
+.dord:not([hidden])+.dwa{margin-left:0}
+.dock.bump .dord{animation:bump .55s ease}
+@media(max-width:430px){.dock.has .dcat span{display:none}.dock.has .dcat{padding:0 16px}}
+body[data-v=menu]{padding-bottom:104px}
+.cl{display:grid;gap:6px;padding:4px 20px 0;overflow:auto;max-height:66vh}
+.cl a{display:flex;align-items:center;gap:14px;min-height:56px;padding:6px 18px;border:1px solid var(--line);border-radius:16px;text-decoration:none;font-weight:700}
+.cl a img{width:52px;height:52px;object-fit:contain;flex:none}
+.cl a span{flex:1}.cl a small{color:var(--mute);font-weight:500;font-size:13px}
+.cl a[aria-current=page]{border-color:var(--ink);background:var(--ink);color:#fff}.cl a[aria-current=page] small{color:#cfcac2}
+</style>
+<dialog id="ord" aria-labelledby="ordT">
+  <div class="dh">
+    <div><h2 id="ordT" data-t="order">Ma commande</h2><p data-t="showW">Montrez cette liste à votre serveur.</p></div>
+    <button class="x" type="button" id="closeOrd" aria-label="Fermer">×</button>
+  </div>
+  <div class="ol" id="ol"></div>
+  <div class="da" style="padding-top:16px"><button type="button" id="clr" data-t="clear">Vider</button><button type="button" class="big" id="done" data-t="done">C'est noté</button></div>
+</dialog>
+
+<dialog id="fdlg" aria-labelledby="fT">
+  <div class="dh">
+    <div><h2 id="fT"></h2><p id="fS"></p></div>
+    <button class="x" type="button" id="fX" aria-label="Fermer">×</button>
+  </div>
+  <div class="fl" id="fl"></div>
+  <div class="warn" id="fw" hidden></div>
+  <div class="da" style="padding-top:16px"><button type="button" id="fClr" hidden>Effacer</button><button type="button" class="big" id="fOk"></button></div>
+</dialog>
+<dialog id="mdlg" aria-labelledby="mT">
+  <div class="dh">
+    <div><h2 id="mT"></h2><p id="mS"></p></div>
+    <button class="x" type="button" id="mX" aria-label="Fermer">×</button>
+  </div>
+  <div class="ml" id="ml" role="radiogroup" aria-labelledby="mT"></div>
+  <div class="da" style="padding-top:16px"><button type="button" class="big" id="mOk"></button></div>
+</dialog>
+<dialog id="sdlg" aria-labelledby="sT">
+  <div class="dh">
+    <div><h2 id="sT"></h2><p id="sS"></p></div>
+    <button class="x" type="button" id="sX" aria-label="Fermer">×</button>
+  </div>
+  <div class="sg" id="sg"></div>
+  <div class="da" style="padding-top:12px"><button type="button" id="sNo"></button></div>
+</dialog>
+<div class="dock" id="dock">
+ <button type="button" class="dcat" id="dcat" aria-haspopup="dialog" aria-label="Catégories"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16 M4 12h16 M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span data-t="cats">Catégories</span></button>
+ <button type="button" class="dord" id="obtn" hidden><span id="obl">Ma commande</span><b id="obc">0</b></button>
+ <a class="dwa" id="dwa" href="https://wa.me/212665716500" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.5A8.5 8.5 0 1 1 8.2 19.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.2 8.3c-.3 1.1.1 2.4 1.4 3.8 1.4 1.4 2.8 2 3.9 1.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+</div>
+<dialog id="cdlg" aria-labelledby="cT">
+ <div class="dh"><div><h2 id="cT" data-t="cats">Catégories</h2><p data-t="catsS">Allez directement à ce qui vous fait envie.</p></div><button class="x" type="button" id="cX" aria-label="Fermer">×</button></div>
+ <nav class="cl" id="cl" aria-labelledby="cT"></nav>
+ <div style="height:18px"></div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const T={
+ order:['Ma commande','My order'],heroT:['Café • Gelato • Desserts','Coffee • Gelato • Desserts'],city:['Kénitra, Maroc','Kénitra, Morocco'],heroP:['Gelato artisanal, pâtisseries faites maison et café, à Kénitra.','Artisan gelato, homemade pastries and coffee, in Kénitra.'],
+ seeMenu:['Voir le menu','See the menu'],bookBday:['Réserver un anniversaire','Book a birthday'],hoursShort:['Ouvert 11h–22h · Fermé le lundi','Open 11am–10pm · Closed Monday'],
+ bdayT:['Fêtez votre anniversaire chez Lanora','Celebrate your birthday at Lanora'],bdayS:['Votre gâteau sur mesure : montrez-nous le modèle de vos rêves, nous le réalisons.','Your custom cake: show us the design you’re dreaming of and we’ll make it.'],
+ toBook:['Pour réserver','To book'],p4:['4 personnes','4 guests'],p8:['8 personnes','8 guests'],p10:['10 personnes','10 guests'],p20:['20 personnes','20 guests'],
+ waBtn:['Réserver sur WhatsApp','Book on WhatsApp'],visitT:['Venir nous voir','Visit us'],visitS:['Lanora, Kénitra.','Lanora, Kénitra.'],hours:['Horaires','Opening hours'],where:['Adresse','Address'],
+ maps:['Ouvrir dans Google Maps','Open in Google Maps'],contact:['Contact','Contact'],foot:['Fait avec passion. Partagé avec amour. Créé pour de doux souvenirs.','Made with passion. Shared with love. Created for sweet memories.'],
+ showW:['Montrez cette liste à votre serveur.','Show this list to your waiter.'],total:['Total','Total'],clear:['Vider','Clear'],done:["C'est noté",'Done'],
+ add:['Ajouter','Add'],added:['Ajouté','Added'],empty:['Votre liste est vide. Touchez « Ajouter » sur un produit.','Your list is empty. Tap “Add” on any product.'],
+ flav:['Parfums','Flavours'],
+ lkTag:['Café • Gelato • Desserts — Kénitra','Coffee • Gelato • Desserts — Kénitra'],lkMenu:['Notre menu','Our menu'],lkMenuS:['Photos · prix','Photos · prices'],lkSite:['Notre site','Our website'],lkSiteS:['L’histoire de Lanora','The Lanora story'],lkMaps:['Nous trouver','Find us'],lkHours:['Ouvert 11h – 22h','Open 11am – 10pm'],lkClosed:['Fermé le lundi','Closed on Monday'],
+ heroEb:['Kénitra · depuis 2026','Kénitra · since 2026'],storyEb:['Fondée en 2026 · Kénitra','Founded in 2026 · Kénitra'],storyT:['L’histoire de Lanora','The Lanora story'],fYear:['Année de création','Year founded'],fYearsV:['2 ans','2 years'],fYears:['de préparation','in the making'],fName:['la fille des fondateurs','the founders’ daughter'],
+ footAbout:['Café, gelato et desserts faits avec amour à Kénitra. Fondée en 2026.','Coffee, gelato and desserts made with love in Kénitra. Founded in 2026.'],fExplore:['Explorer','Explore'],fFollow:['Suivez-nous','Follow us'],
+ ourMenu:['Notre menu','Our menu'],ourMenuS:['Choisissez une catégorie. Ajoutez vos envies, puis montrez la liste au serveur.','Pick a category. Add what you like, then show the list to your waiter.'],allCats:['Toutes les catégories','All categories'],toSite:['Découvrir Lanora','Discover Lanora'],toLinks:['Tous nos liens','All our links'],
+ cats:['Catégories','Categories'],catsS:['Allez directement à ce qui vous fait envie.','Jump straight to what you feel like.'],sendWa:['Envoyer sur WhatsApp','Send on WhatsApp'],prev:['Précédent','Previous'],next:['Suivant','Next'],items:['produits','items'],withG:['avec gelato','with gelato'],plain:['nature','plain'],close:['Fermer','Close']
+};
+const rules=[['Acompte de 50 % à la réservation','50% deposit when you reserve'],['Une boisson par invité, en supplément','One drink per guest, charged separately'],['Le week-end, 2 h de fête (prolongation possible avec supplément)','Weekend parties last 2 hours (extra time available for a fee)'],["Merci d'arriver à l'heure pour profiter de tout votre créneau",'Please arrive on time to enjoy your full slot']];
+const STORY=[
+ ['Chaque beau rêve commence par une raison. Lanora est née de l’amour d’une famille et du rêve d’apporter quelque chose de spécial à sa ville natale, Kénitra.','Every beautiful dream begins with a reason. Lanora began with a family’s love and a dream to bring something special to their hometown of Kénitra.'],
+ ['Après des années à découvrir des lieux et des cultures à travers le monde, notre fondateur a rêvé d’un endroit où partager de beaux moments ensemble, sans avoir à voyager ailleurs pour vivre quelque chose de vraiment spécial.','After years of discovering places and cultures around the world, our founder dreamed of a place where people could share beautiful moments together, without travelling elsewhere for something truly special.'],
+ ['Portant le prénom de Nora, la fille de ses fondateurs, Lanora a ouvert ses portes en 2026, après plus de deux années d’amour, de patience et de dévouement. Chaque détail a été imaginé avec un souhait simple : un lieu accueillant, chaleureux et plein de vie.','Named after Nora, the founders’ daughter, Lanora opened its doors in 2026 after more than two years of love, patience and dedication. Every detail was imagined with one simple wish: a place that feels welcoming, warm and full of life.'],
+ ['Nos chefs, notre direction et toute l’équipe partagent le même esprit : accueillir chacun avec le sourire, prendre soin de chaque détail, et faire en sorte que chaque client se sente comme chez lui.','Our chefs, management and the whole team share the same spirit: welcome everyone with a smile, care for every detail, and make every guest feel at home.'],
+ ['Venez pour le gelato, revenez pour les pâtisseries et le café, et repartez avec le sourire et un beau souvenir. Car Lanora n’a jamais été pensée comme un simple lieu de passage, mais comme une petite partie de la vie de chacun.','Come for the gelato, return for the pastries and coffee, and leave with a smile and a beautiful memory. Because Lanora was never meant to be just a place to visit, but a little part of people’s lives.']
+];
+const THUMB={gelato:'flav/pistachio.jpg',bowls:'png/bowl.jpg',coffee:'thumb/6_spanish_latte.jpg',tea:'thumb/7_matcha_latte.jpg',shakes:'thumb/7_oreo.jpg',mocktails:'thumb/8_lanora_signature.jpg',warm:'thumb/9_lava.jpg',cookies:'thumb/11_chocolate.jpg',desserts:'thumb/11_london_cake.jpg'};
+const days=[['Lundi','Monday',0],['Mardi','Tuesday',1],['Mercredi','Wednesday',1],['Jeudi','Thursday',1],['Vendredi','Friday',1],['Samedi','Saturday',1],['Dimanche','Sunday',1]];
+const P=(id,n,p,d,img)=>({id,n,p,d,img});
+const M=[
+ {id:'gelato',t:['Glaces','Gelato'],s:['Glaces artisanales. Touchez « Ajouter » sur 1, 2 ou 3 boules pour choisir vos parfums.','Artisan ice cream. Tap “Add” on 1, 2 or 3 scoops to pick your flavours.'],flav:'Vanilla, Chocolate, Coffee, Caramel, Stracciatella, Cookies, Brownie, Pistachio (+7DH), Dubai Chocolate (+7DH), Hazelnut, Strawberry, Raspberry, Cherry, Mango, Passion Fruit, Pineapple, Tropical, Banana, Fig, Lemon, Tiramisu, Cheesecake, Red Velvet, Speculoos, Oreo, Kinder, Raffaello, Nougat, Yogurt, Matcha, Date, Orange Blossom, Rose, Bubblegum, Pina Colada',
+  rows:[{...P('g1','1 Scoop / 1 Boule',18),pick:1},P('g2','Lanora Premium Pistachio',25),P('g3','Lanora Dubai Chocolate',25),{...P('g4','2 Scoops / 2 Boules',35),pick:2},{...P('g5','3 Scoops / 3 Boules',50),pick:3}]},
+ {id:'bowls',t:['Coupes','Bowls'],s:['À partager, avec fruits secs et fruits frais.','To share, with nuts and fresh fruit.'],
+  rows:[P('b1','Bowl Kids',38,'Bubble Gum, Vanilla, chantilly, M&M’s or Marshmallow'),P('b2','Bowl Lanora',65,'Lanora, Tropical, Lemon, fruits secs et fruits frais'),P('b3','Bowl Bueno',65,'Kinder Bueno, Raffaello, Ferrero Rocher, fruits secs et fruits frais'),P('b4','Bowl Chef',70,'Exotic, Banana, Mango, fruits secs et fruits frais'),P('b5','Bowl Family',130,'6 scoops, fruits secs et fruits frais'),P('b6','Bowl Grand Family',220,'10 scoops, fruits secs et fruits frais')]},
+ {id:'coffee',t:['Cafés','Coffee'],s:['Chauds et glacés, du moins cher au plus cher.','Hot and iced, cheapest first.'],
+  grid:[P('c1','Expresso',22,'','6_expresso'),P('c2','Americano',22,'Hot Water • Expresso','6_americano'),P('c3','Iced Americano',25,'Water • Expresso • Ice Cubes','6_iced_americano'),P('c4','Double Expresso',30,'','6_double_expresso'),P('c5','Latte',30,'Steamed Milk • Expresso','6_latte'),P('c6','Cappuccino',30,'Foamed Milk • Expresso','6_cappuccino'),P('c7','Spanish Latte',32,'Steamed Milk • Expresso • Nestle','6_spanish_latte'),P('c8','Hot Chocolate',35,'Steamed Milk • Chocolate','6_hot_chocolate'),P('c9','Mocha',35,'Steamed Milk • Expresso • Chocolate','6_mocha'),P('c10','Iced Coffee Latte',35,'Milk • Expresso • Ice Cubes','6_iced_coffee_latte'),P('c11','Iced Spanish Latte',38,'Milk • Condensed Milk • Ice Cubes • Expresso','6_iced_spanish_latte'),P('c12','Macchiato',40,'Steamed Milk • Caramel • Vanilla • Expresso','6_macchiato'),P('c13','Chocolat Fondu',45,'','6_chocolat_fondu'),P('c14','Affogato',50,'Expresso • Gelato','6_affogato'),P('c15','Pistachio Hot Chocolate',65,'','6_pistachio'),P('c16','Water 50 cl',12,'Mondariz','6_water_50_cl_12dh'),P('c17','Oulmès',15,'Sparkling water','6_water_50_cl_12dh')],
+  tape:[['Une petite note de lait · +10 DH','A little milk note · +10 DH','Oat milk • Coconut milk • Lactose free milk • Almond milk'],['Une petite note de saveur · +10 DH','A little flavour note · +10 DH','Vanilla • Caramel • Hazelnut • Cinnamon']]},
+ {id:'tea',t:['Thés & Matcha','Tea & Matcha'],s:['Thés, infusions et matcha glacés.','Teas, infusions and iced matcha.'],
+  grid:[P('t1','Moroccan',20,'','7_moroccan'),P('t2','Infusion',20,'','7_infusion'),P('t3','Verbena',20,'','7_verbena'),P('t4','Iced Tea',30,'','7_iced_tea'),P('m1','Matcha Latte',42,'','7_matcha_latte'),P('m2','Iced Matcha Latte',42,'','7_iced_matcha'),P('m3','Iced Mango Matcha',52,'','7_iced_mango'),P('m4','Iced Strawberry Matcha',52,'','7_iced_strawberry'),P('m5','Iced Ube Matcha Latte',52,'','7_iced_ube')]},
+ {id:'shakes',t:['Milkshakes au gelato','Gelato Milkshakes'],s:['Faits avec notre gelato.','Made with our gelato.'],
+  grid:[P('s1','Vanilla',55,'','7_vanilla'),P('s2','Chocolate',55,'','7_chocolate'),P('s3','Fruits Rouges',65,'','7_fruits_rouges'),P('s4','Oreo',65,'','7_oreo'),P('s5','Kinder Bueno',65,'','7_kinder_bueno'),P('s6','Ferrero Rocher',65,'','7_ferrero'),P('s7','Orange Shake',65,'','7_orange_shake')]},
+ {id:'mocktails',t:['Mocktails & jus frais','Mocktails & Fresh Juices'],s:['Jus frais pressés et mocktails maison.','Freshly pressed juices and house mocktails.'],
+  grid:[P('j1','Orange',30,'','8_orange'),P('j2','Ananas',38,'','8_ananas'),P('j3','Strawberry',38,'','8_strawberry'),P('j4','Banana',38,'','8_banana'),P('j5','Mojito',40,'Passion Fruit, Strawberry, Mango or Ananas','8_mojito'),P('j6','Raspberry',40,'','8_raspberry'),P('j7','Mango',42,'','8_mango'),P('j8','Exotic',45,'','8_exotic'),P('j9','Avocado',45,'','8_avocado'),P('j10','Pina Colada',50,'','8_pina_colada'),P('j11','Avocado & Nuts',50,'','8_avocado_and_nuts'),P('j12','Lanora Signature',65,'','8_lanora_signature')]},
+ {id:'warm',t:['Fondants, San Sebastian & crêpes','Lava cakes, San Sebastian & crêpes'],s:['Servis chauds, avec ou sans gelato.','Served warm, with or without gelato.'],
+  blocks:[{h:'Lava cake / Fondant chocolat',img:'lava',rows:[P('l1','Chocolate',35),P('l2','Caramel',35),P('l3','Hazelnut',45),P('l4','Raspberry',45),P('l5','Kunafa Pistachio',50)],note:['Avec gelato +15 DH · parfum premium (pistache, chocolat de Dubaï) +7 DH en plus','With gelato +15 DH · premium flavour (pistachio, Dubai chocolate) +7 DH extra']},
+   {h:'San Sebastian',img:'9_sansebastian',rows:[P('ss1','Chocolate',50),P('ss2','Lotus',50),P('ss3','Pistachio',60)]},
+   {h:'Crêpes / Gaufres / Pancakes',img:'9_crepes',rows:[P('cr1','Honey',35),P('cr2','Caramel',40),P('cr3','Lotus',40),P('cr4','Chocolate',40),P('cr5','Amlou',40),P('cr6','Chocolate & Banana',45),P('cr7','Triple Chocolate',60)],note:['Supplément gelato +15 DH · Parfums premium +25 DH','Gelato supplement +15 DH · Premium flavours +25 DH']}]},
+ {id:'cookies',t:['Cookies','Cookies'],s:['Cuits chaque jour.','Baked every day.'],
+  grid:[P('k1','Chocolate',30,'','11_chocolate'),P('k2','Hazelnut',30,'','11_hazelnut'),P('k3','Red Velvet',30,'','11_red_velvet'),P('k4','Pistachio',40,'','11_pistachio')],
+  rows:[P('k5','Cookie with Gelato',45),P('k6','Pistachio Cookie with Pistachio Gelato',60)]},
+ {id:'desserts',t:['Desserts','Desserts'],s:['Faits à la main, un par un.','Made by hand, one by one.'],
+  grid:[P('d1','Mini Trompe l’Oeil',15,'','11_mini_trompe_loeil'),P('d2','Tarte Framboise',20,'S 20 DH · L 45 DH','11_tarte_framboise'),P('d3','Lemon',35,'','11_lemon'),P('d4','Snickers',35,'','11_snickers'),P('d5','Lanora Raspberry',35,'','11_lanora_raspberry'),P('d6','Mango American Cake',35,'','11_mango'),P('d7','Red Fruits American Cake',35,'','11_red_fruits'),P('d8','Tarte Citron',45,'','11_tarte_citron'),P('d9','Saint Michelle',50,'','11_saint_michelle'),P('d10','Choco Dubai',50,'','11_choco_dubai'),P('d11','Black Forest',50,'','11_black_forest'),P('d12','Lanora Hazelnut',50,'','11_lanora_hazelnut'),P('d13','London Cake',50,'Le plus populaire · Most popular','11_london_cake'),P('d14','Red Velvet Cake',50,'','11_red_velvet_cake'),P('d15','Cheesecake',50,'','11_cheesecake'),P('d16','Saint Michelle Pistachio',70,'','11_saint_michelle_pistachio')],
+  rows:[P('o1','Muffin Chocolate',20),P('o2','Muffin Red Fruits',20),P('o3','Muffin Nature',25),P('o4','Cheesecake (part)',50),P('o5','Tiramisu',60),P('o6','1 Piece Gelato Cake',50)],rowsT:['Autres desserts','Other desserts']}
+];
+const FRN={"1 Scoop / 1 Boule": "1 boule", "2 Scoops / 2 Boules": "2 boules", "3 Scoops / 3 Boules": "3 boules", "Lanora Premium Pistachio": "Pistache premium Lanora", "Lanora Dubai Chocolate": "Chocolat de Dubaï Lanora", "Bowl Kids": "Coupe enfant", "Bowl Lanora": "Coupe Lanora", "Bowl Bueno": "Coupe Bueno", "Bowl Chef": "Coupe du chef", "Bowl Family": "Coupe famille", "Bowl Grand Family": "Coupe grande famille", "Expresso": "Expresso", "Americano": "Americano", "Iced Americano": "Americano glacé", "Double Expresso": "Double expresso", "Latte": "Latte", "Cappuccino": "Cappuccino", "Spanish Latte": "Spanish latte", "Hot Chocolate": "Chocolat chaud", "Mocha": "Moka", "Iced Coffee Latte": "Latte glacé", "Iced Spanish Latte": "Spanish latte glacé", "Macchiato": "Macchiato", "Chocolat Fondu": "Chocolat fondu", "Affogato": "Affogato", "Pistachio Hot Chocolate": "Chocolat chaud pistache", "Water 50 cl": "Eau 50 cl", "Oulmès": "Oulmès", "Moroccan": "Thé marocain", "Infusion": "Infusion", "Verbena": "Verveine", "Iced Tea": "Thé glacé", "Matcha Latte": "Matcha latte", "Iced Matcha Latte": "Matcha latte glacé", "Iced Mango Matcha": "Matcha mangue glacé", "Iced Strawberry Matcha": "Matcha fraise glacé", "Iced Ube Matcha Latte": "Matcha latte ube glacé", "Vanilla": "Vanille", "Chocolate": "Chocolat", "Fruits Rouges": "Fruits rouges", "Oreo": "Oreo", "Kinder Bueno": "Kinder Bueno", "Ferrero Rocher": "Ferrero Rocher", "Orange Shake": "Shake orange", "Orange": "Orange", "Ananas": "Ananas", "Strawberry": "Fraise", "Banana": "Banane", "Mojito": "Mojito", "Raspberry": "Framboise", "Mango": "Mangue", "Exotic": "Exotique", "Avocado": "Avocat", "Pina Colada": "Piña colada", "Avocado & Nuts": "Avocat & fruits secs", "Lanora Signature": "Signature Lanora", "Caramel": "Caramel", "Hazelnut": "Noisette", "Kunafa Pistachio": "Kunafa pistache", "Lotus": "Lotus", "Pistachio": "Pistache", "Honey": "Miel", "Amlou": "Amlou", "Chocolate & Banana": "Chocolat & banane", "Triple Chocolate": "Triple chocolat", "Red Velvet": "Red velvet", "Cookie with Gelato": "Cookie avec gelato", "Pistachio Cookie with Pistachio Gelato": "Cookie pistache avec gelato pistache", "Mini Trompe l’Oeil": "Mini trompe-l’œil", "Tarte Framboise": "Tarte framboise", "Lemon": "Citron", "Snickers": "Snickers", "Lanora Raspberry": "Framboise Lanora", "Mango American Cake": "American cake mangue", "Red Fruits American Cake": "American cake fruits rouges", "Tarte Citron": "Tarte citron", "Saint Michelle": "Saint Michelle", "Choco Dubai": "Choco Dubaï", "Black Forest": "Forêt-noire", "Lanora Hazelnut": "Noisette Lanora", "London Cake": "London cake", "Red Velvet Cake": "Gâteau red velvet", "Cheesecake": "Cheesecake", "Saint Michelle Pistachio": "Saint Michelle pistache", "Muffin Chocolate": "Muffin chocolat", "Muffin Red Fruits": "Muffin fruits rouges", "Muffin Nature": "Muffin nature", "Cheesecake (part)": "Cheesecake (part)", "Tiramisu": "Tiramisu", "1 Piece Gelato Cake": "1 part de gâteau glacé", "Lava cake / Fondant chocolat": "Fondant au chocolat", "San Sebastian": "San Sebastian", "Crêpes / Gaufres / Pancakes": "Crêpes / gaufres / pancakes"};
+const ENN={"1 Scoop / 1 Boule": "1 Scoop", "2 Scoops / 2 Boules": "2 Scoops", "3 Scoops / 3 Boules": "3 Scoops", "Lava cake / Fondant chocolat": "Lava cake", "Crêpes / Gaufres / Pancakes": "Crêpes / Waffles / Pancakes"};
+const FRD={"Hot Water • Expresso": "Eau chaude • expresso", "Water • Expresso • Ice Cubes": "Eau • expresso • glaçons", "Steamed Milk • Expresso": "Lait chaud • expresso", "Foamed Milk • Expresso": "Mousse de lait • expresso", "Steamed Milk • Expresso • Nestle": "Lait chaud • expresso • Nestlé", "Steamed Milk • Chocolate": "Lait chaud • chocolat", "Steamed Milk • Expresso • Chocolate": "Lait chaud • expresso • chocolat", "Milk • Expresso • Ice Cubes": "Lait • expresso • glaçons", "Milk • Condensed Milk • Ice Cubes • Expresso": "Lait • lait concentré • glaçons • expresso", "Steamed Milk • Caramel • Vanilla • Expresso": "Lait chaud • caramel • vanille • expresso", "Expresso • Gelato": "Expresso • gelato", "Sparkling water": "Eau gazeuse", "Passion Fruit, Strawberry, Mango or Ananas": "Fruit de la passion, fraise, mangue ou ananas", "Le plus populaire · Most popular": "Le plus populaire", "Bubble Gum, Vanilla, chantilly, M&M’s or Marshmallow": "Chewing-gum, vanille, chantilly, M&M’s ou marshmallow", "Lanora, Tropical, Lemon, fruits secs et fruits frais": "Lanora, tropical, citron, fruits secs et fruits frais", "Kinder Bueno, Raffaello, Ferrero Rocher, fruits secs et fruits frais": "Kinder Bueno, Raffaello, Ferrero Rocher, fruits secs et fruits frais", "Exotic, Banana, Mango, fruits secs et fruits frais": "Exotique, banane, mangue, fruits secs et fruits frais", "6 scoops, fruits secs et fruits frais": "6 boules, fruits secs et fruits frais", "10 scoops, fruits secs et fruits frais": "10 boules, fruits secs et fruits frais"};
+const END={"Le plus populaire · Most popular": "Most popular", "Lanora, Tropical, Lemon, fruits secs et fruits frais": "Lanora, Tropical, Lemon, nuts and fresh fruit", "Kinder Bueno, Raffaello, Ferrero Rocher, fruits secs et fruits frais": "Kinder Bueno, Raffaello, Ferrero Rocher, nuts and fresh fruit", "Exotic, Banana, Mango, fruits secs et fruits frais": "Exotic, Banana, Mango, nuts and fresh fruit", "6 scoops, fruits secs et fruits frais": "6 scoops, nuts and fresh fruit", "10 scoops, fruits secs et fruits frais": "10 scoops, nuts and fresh fruit"};
+const FLFR={"Vanilla": "Vanille", "Chocolate": "Chocolat", "Coffee": "Café", "Caramel": "Caramel", "Stracciatella": "Stracciatella", "Cookies": "Cookies", "Brownie": "Brownie", "Pistachio (+7DH)": "Pistache (+7DH)", "Dubai Chocolate (+7DH)": "Chocolat de Dubaï (+7DH)", "Hazelnut": "Noisette", "Strawberry": "Fraise", "Raspberry": "Framboise", "Cherry": "Cerise", "Mango": "Mangue", "Passion Fruit": "Fruit de la passion", "Pineapple": "Ananas", "Tropical": "Tropical", "Banana": "Banane", "Fig": "Figue", "Lemon": "Citron", "Tiramisu": "Tiramisu", "Cheesecake": "Cheesecake", "Red Velvet": "Red velvet", "Speculoos": "Spéculoos", "Oreo": "Oreo", "Kinder": "Kinder", "Raffaello": "Raffaello", "Nougat": "Nougat", "Yogurt": "Yaourt", "Matcha": "Matcha", "Date": "Datte", "Orange Blossom": "Fleur d’oranger", "Rose": "Rose", "Bubblegum": "Chewing-gum", "Pina Colada": "Piña colada"};
+const nm=n=>L=='fr'?(FRN[n]||n):(ENN[n]||n);const dsc=d=>L=='fr'?(FRD[d]||d):(END[d]||d);const fl=f=>L=='fr'?(FLFR[f]||f):f;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='fr';try{L=localStorage.getItem('lnr_lang')||'fr'}catch(e){}
+let cart={};try{const raw=JSON.parse(localStorage.getItem('lnr_cart')||'{}');for(const k in raw){const v=raw[k];cart[k]=typeof v=='number'?{id:k,q:v,f:[]}:v}}catch(e){}
+const idx={};
+const LX={"6_expresso":-14.31,"6_americano":-17.1,"6_iced_americano":-16.93,"6_double_expresso":-16.85,"6_latte":-14.06,"6_cappuccino":-15.07,"6_spanish_latte":-14.56,"6_hot_chocolate":-12.45,"6_mocha":-11.94,"6_iced_coffee_latte":-16.93,"6_iced_spanish_latte":-16.59,"6_macchiato":-16.93,"6_chocolat_fondu":-17.1,"6_affogato":-16.76,"6_pistachio":-13.8,"6_water_50_cl_12dh":-23.27,"7_moroccan":-21.15,"7_infusion":-16.93,"7_verbena":-17.01,"7_iced_tea":-11.77,"7_vanilla":-18.11,"7_chocolate":-17.01,"7_fruits_rouges":-17.1,"7_oreo":-19.21,"7_kinder_bueno":-18.7,"7_ferrero":-17.01,"7_orange_shake":-17.44,"8_orange":-21.07,"8_ananas":-21.41,"8_strawberry":-15.41,"8_banana":-21.75,"8_mojito":-17.1,"8_raspberry":-21.66,"8_mango":-22.51,"8_exotic":-20.39,"8_avocado":-15.83,"8_pina_colada":-26.99,"8_avocado_and_nuts":-14.56,"8_lanora_signature":-18.03,"11_chocolate":-16.76,"11_hazelnut":-16.59,"11_red_velvet":-16.59,"11_pistachio":-16.42,"11_mini_trompe_loeil":-17.1,"11_tarte_framboise":-16.17,"11_lemon":-17.27,"11_snickers":-16.59,"11_lanora_raspberry":-17.77,"11_mango":-13.38,"11_red_fruits":-15.41,"11_tarte_citron":-16.42,"11_saint_michelle":-17.27,"11_choco_dubai":-17.35,"11_black_forest":-16.93,"11_lanora_hazelnut":-16.76,"11_london_cake":-17.44,"11_red_velvet_cake":-15.75,"11_cheesecake":-10.25,"11_saint_michelle_pistachio":-16.0,"7_matcha_latte":-15.32,"7_iced_matcha":-18.37,"7_iced_mango":-17.35,"7_iced_strawberry":-18.37,"7_iced_ube":-17.44};
+const OVR={'11_cheesecake':'width:130.28%;height:120.97%;top:-20.97%'};
+const AR={6:'142/86',7:'142/88',8:'142/114',11:'142/62'};
+const PREM=['Pistachio (+7DH)','Dubai Chocolate (+7DH)'];
+const FLAV=M[0].flav.split(', ');
+const fslug=f=>f.replace(' (+7DH)','').toLowerCase().replace(/[^a-z]+/g,'_');
+const tr=k=>(T[k]||[k,k])[L=='fr'?0:1];
+const pick=a=>a[L=='fr'?0:1];
+const qOf=id=>Object.values(cart).filter(c=>c.id==id).reduce((a,c)=>a+c.q,0);
+const lab=id=>{const n=qOf(id);return n?tr('added')+' · '+n:tr('add')};
+const btn=id=>`<button type="button" class="add${qOf(id)?' in':''}" data-add="${id}">${lab(id)}</button>`;
+function card(x){x={...x,n:nm(x.n),d:x.d&&dsc(x.d)};idx[x.id]={n:x.n};const pg=x.img.split('_')[0];return `<div class="it"><div class="ph" style="--ar:${AR[pg]||'1'}"><img src="photos/${x.img}.png" alt="${esc(x.n)}" loading="lazy" width="460" height="300" style="left:${LX[x.img]??-10.56}%;${OVR[x.img]||''}"></div><h3>${esc(x.n)}</h3><div class="pr">${x.p} DH</div>${x.d?`<div class="ds">${esc(x.d)}</div>`:''}${btn(x.id)}</div>`}
+function row(x){x={...x,n:nm(x.n),d:x.d&&dsc(x.d)};idx[x.id]={n:x.n,pick:x.pick};return `<div class="row"><div class="n"><b>${esc(x.n)}</b>${x.d?`<span>${esc(x.d)}</span>`:''}</div><span class="pr">${x.p} DH</span>${btn(x.id)}</div>`}
+function render(){
+ document.documentElement.lang=L;
+ document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));
+ document.getElementById('lfr').setAttribute('aria-pressed',L=='fr');document.getElementById('len').setAttribute('aria-pressed',L=='en');document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang==L));
+ document.getElementById('storyP').innerHTML=STORY.map(p=>`<p>${esc(pick(p))}</p>`).join('');
+ document.getElementById('closeOrd').setAttribute('aria-label',tr('close'));document.getElementById('openOrd').setAttribute('aria-label',tr('order'));
+ document.getElementById('rules').innerHTML=rules.map(r=>`<li>${esc(pick(r))}</li>`).join('');
+ const now=new Date(),td=(now.getDay()+6)%7,hh=now.getHours(),openNow=days[td][2]&&hh>=11&&hh<22;
+ document.getElementById('hstat').textContent=openNow?(L=='fr'?'Ouvert maintenant':'Open now'):(L=='fr'?'Fermé pour le moment':'Closed right now');document.getElementById('hstat').className='hstat'+(openNow?' on':'');
+ document.getElementById('hrs').innerHTML=days.map((d,i)=>`<div class="${d[2]?'':'off'}${i==td?' today':''}"><span>${pick(d)}</span><span>${d[2]?'11:00 – 22:00':(L=='fr'?'Fermé':'Closed')}</span></div>`).join('');
+ document.getElementById('cats').innerHTML=M.map(c=>`<a href="#/menu/${c.id}" data-c="${c.id}">${esc(pick(c.t))}</a>`).join('');
+ const cnt=c=>(c.grid||[]).length+(c.rows||[]).length+(c.blocks||[]).reduce((a,b)=>a+b.rows.length,0);
+ document.getElementById('cgrid').innerHTML=M.map(c=>`<a href="#/menu/${c.id}"><div class="im"><img src="${THUMB[c.id]}" alt="" loading="lazy"></div><b>${esc(pick(c.t))}</b><small>${cnt(c)} ${tr('items')}</small></a>`).join('');
+ document.getElementById('cl').innerHTML=M.map(c=>`<a href="#/menu/${c.id}" data-c="${c.id}"><span>${esc(pick(c.t))}</span><small>${cnt(c)}</small></a>`).join('');
+ const SECS={};M.forEach(c=>{SECS[c.id]=(()=>{
+  let h=`<section class="band sec" id="${c.id}"><div class="in"><h2>${esc(pick(c.t))}</h2><p class="sub">${esc(pick(c.s))}</p>`;
+  if(c.grid)h+=`<div class="grid">${c.grid.map(card).join('')}</div>`;
+  if(c.tape)h+=c.tape.map(t=>`<div class="tape"><b>${esc(pick(t))}</b>${esc(t[2])}</div>`).join('');
+  if(c.rows){if(c.rowsT)h+=`<div class="sub2">${esc(pick(c.rowsT))}</div>`;h+=`<div class="rows">${c.rows.map(row).join('')}</div>`}
+  if(c.blocks)h+=c.blocks.map(b=>{
+   const rs=b.two?b.rows.map(r=>row({id:r[0],n:nm(r[1])+' · '+tr('plain'),p:r[2]})+row({id:r[0]+'g',n:nm(r[1])+' · '+tr('withG'),p:r[3]})).join(''):b.rows.map(row).join('');
+   return `<div class="split" style="margin-bottom:34px"><div class="ph"><img src="png/${b.img}.png" alt="${esc(nm(b.h))}" loading="lazy"></div><div><div class="sub2" style="margin-top:0">${esc(nm(b.h))}</div><div class="rows">${rs}</div>${b.note?`<div class="tape" style="margin-inline:0">${esc(pick(b.note))}</div>`:''}</div></div>`}).join('');
+  return h+`</div></section>`})()});
+ window.__SECS=SECS;
+ const PFX=[[/^s[1-6]$/,'Milkshake','Milkshake',1],[/^j(1|2|3|4|6|7|9|11)$/,'Jus','Juice',1],[/^l\d$/,'Fondant','Lava Cake',1],[/^ss\d$/,'San Sebastian','San Sebastian',0],[/^cr\d$/,'Crêpe','Crêpe',1],[/^k[1-4]$/,'Cookie','Cookie',1],[/^t1$/,'Thé','Tea',1]];
+ Object.keys(idx).forEach(id=>{const r=PFX.find(p=>p[0].test(id));if(!r||idx[id].full)return;const n=idx[id].n;const lo=n.toLowerCase();idx[id].n=L=='fr'?(r[1]=='Jus'?'Jus '+(/^[aeiouhéè]/.test(lo)?'d’':'de ')+lo:r[1]+' '+lo):(r[3]?n+' '+r[2]:r[2]+' '+n);idx[id].full=1});
+ const msg=L=='fr'?'Bonjour Lanora, je voudrais réserver un anniversaire. Date : … Nombre de personnes : …':'Hello Lanora, I would like to book a birthday. Date: … Number of guests: …';
+ document.getElementById('waBday').href='https://wa.me/212665716500?text='+encodeURIComponent(msg);
+ drawCart();route(true);
+}
+function save(){try{localStorage.setItem('lnr_cart',JSON.stringify(cart));localStorage.setItem('lnr_lang',L)}catch(e){}}
+function drawCart(){
+ const ks=Object.keys(cart).filter(k=>cart[k].q>0&&idx[cart[k].id]);
+ const nq=ks.reduce((a,k)=>a+cart[k].q,0);document.getElementById('cnt').textContent=nq;document.getElementById('obc').textContent=nq;document.getElementById('obl').textContent=tr('order');document.getElementById('obtn').hidden=!nq;document.getElementById('dock').classList.toggle('has',!!nq);document.getElementById('dwa').href=waLink();
+ document.getElementById('ol').innerHTML=ks.length?ks.map(k=>{const c=cart[k],ex=c.f.filter(f=>PREM.includes(f)).length;return `<div class="oi"><div class="n">${esc(idx[c.id].n)}${c.f.length?`<span>${esc(Object.entries(c.f.map(disp).reduce((o,x)=>(o[x]=(o[x]||0)+1,o),{})).map(([x,n])=>n>1?x+' ×'+n:x).join(', '))}${ex?` · +${7*ex} DH`:''}</span>`:''}</div><div class="q"><button type="button" data-q="${esc(k)}" data-d="-1" aria-label="−">−</button><b>${c.q}</b><button type="button" data-q="${esc(k)}" data-d="1" aria-label="+">+</button></div></div>`}).join(''):`<div class="empty">${esc(tr('empty'))}</div>`;
+}
+let tt;
+function flash(id,extra){
+ const b=document.getElementById('openOrd');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');const ob=document.getElementById('dock');ob.classList.remove('bump');void ob.offsetWidth;ob.classList.add('bump');
+ const t=document.getElementById('toast');t.textContent=(L=='fr'?'Ajouté : ':'Added: ')+idx[id].n+(extra||'');t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1600);
+}
+function refreshBtns(id){document.querySelectorAll(`[data-add="${id}"]`).forEach(b=>{b.classList.toggle('in',!!qOf(id));b.textContent=lab(id)})}
+function addItem(id,f){const k=f&&f.length?id+'|'+f.join(','):id;cart[k]=cart[k]||{id,q:0,f:f||[]};cart[k].q++;save();refreshBtns(id);drawCart();flash(id)}
+function setQ(k,d){const c=cart[k];if(!c)return;c.q+=d;if(c.q<=0)delete cart[k];save();refreshBtns(c.id);drawCart();if(d>0)flash(c.id)}
+// flavour picker
+const fd=document.getElementById('fdlg');let fId=null,fN=0,fSel=[];
+function openPick(id){fId=id;fN=idx[id].pick;fSel=[];drawPick();fd.showModal?fd.showModal():fd.setAttribute('open','')}
+function drawPick(){
+ document.getElementById('fT').textContent=L=='fr'?`Choisissez ${fN>1?'vos '+fN+' parfums':'votre parfum'}`:`Choose ${fN>1?'your '+fN+' flavours':'your flavour'}`;
+ document.getElementById('fS').textContent=idx[fId].n+' · '+fSel.length+' / '+fN+(fN>1?(L=='fr'?' · touchez deux fois pour une double boule':' · tap twice for a double scoop'):'');document.getElementById('fClr').hidden=!fSel.length;document.getElementById('fClr').textContent=L=='fr'?'Effacer':'Clear';
+ document.getElementById('fl').innerHTML=FLAV.map((f,i)=>{const c=fSel.filter(x=>x==f).length;return `<button type="button" data-fl="${i}" aria-pressed="${c>0}"><img src="flav/${fslug(f)}.jpg" alt="" loading="lazy" width="320" height="320">${c?`<i>${c>1?'×'+c:'✓'}</i>`:''}<span>${esc(fl(f).replace(' (+7DH)',''))}</span>${PREM.includes(f)?'<small>+7 DH</small>':''}</button>`}).join('');
+ const ex=fSel.filter(f=>PREM.includes(f));const w=document.getElementById('fw');
+ const un=[...new Set(ex)];w.hidden=!ex.length;w.textContent=L=='fr'?`Attention : ${un.map(f=>fl(f).replace(' (+7DH)','')).join(' et ')} ${un.length>1?'ajoutent':'ajoute'} 7 DH par boule (+${7*ex.length} DH).`:`Heads up: ${un.map(f=>f.replace(' (+7DH)','')).join(' and ')} ${un.length>1?'add':'adds'} 7 DH per scoop (+${7*ex.length} DH).`;
+ const ok=document.getElementById('fOk');ok.disabled=fSel.length!=fN;ok.style.opacity=ok.disabled?.45:1;
+ ok.textContent=fSel.length==fN?(L=='fr'?'Ajouter à ma commande':'Add to my order'):(L=='fr'?`Encore ${fN-fSel.length} à choisir`:`${fN-fSel.length} more to pick`);
+ document.getElementById('fX').setAttribute('aria-label',tr('close'));
+}
+document.getElementById('fl').addEventListener('click',e=>{const b=e.target.closest('[data-fl]');if(!b)return;const f=FLAV[+b.dataset.fl];
+ if(fSel.length<fN)fSel.push(f);else if(fN==1)fSel=[f];else if(fSel.includes(f)){const i=fSel.lastIndexOf(f);fSel.splice(i,1)}else return;drawPick()});
+document.getElementById('fClr').onclick=()=>{fSel=[];drawPick()};
+document.getElementById('fOk').onclick=()=>{if(fSel.length!=fN)return;fd.close();addItem(fId,fSel.slice())};
+document.getElementById('fX').onclick=()=>fd.close();
+fd.addEventListener('click',e=>{if(e.target===fd)fd.close()});
+
+// ---- milk picker (coffee & matcha) ----
+const NOMILK=['c1','c2','c3','c4','c14'];
+const MILKS=[['none','Sans lait','No milk',0],['regular','Lait normal','Regular milk',0],['oat','Lait d’avoine','Oat milk',10],['coconut','Lait de coco','Coconut milk',10],['lactose','Lait sans lactose','Lactose free milk',10],['almond','Lait d’amande','Almond milk',10]];
+const NOMILKI=['c1','c2','c3','c4','c13','c14'];
+const isMilkItem=id=>/^(c([1-9]|1[0-5])|m[1-5])$/.test(id)&&!NOMILKI.includes(id);
+const milkOpts=id=>MILKS.slice(1);
+const SYRS=[['none','Sans saveur','No flavour',0],['vanilla','Vanille','Vanilla',10],['caramel','Caramel','Caramel',10],['hazelnut','Noisette','Hazelnut',10],['cinnamon','Cannelle','Cinnamon',10]];
+const SYRI=['c1','c2','c3','c4','c5','c6','c10','m1','m2'];
+const isSyrItem=id=>SYRI.includes(id);
+const LISTS={
+ milk:{t:['Quel lait\u00a0?','Which milk?'],s:['laits végétaux +10 DH','plant milks +10 DH'],o:MILKS.slice(1),inc:1},
+ syr:{t:['Une saveur\u00a0?','Add a flavour?'],s:['sirops +10 DH','syrups +10 DH'],o:SYRS},
+ gel:{t:['Avec du gelato\u00a0?','With gelato?'],s:['servi chaud','served warm'],o:[['plain','Nature','Plain',0],['gelato','Avec une boule de gelato','With a scoop of gelato',15],['premium','Avec une boule premium (pistache ou chocolat de Dubaï)','With a premium scoop (pistachio or Dubai chocolate)',22]]},
+ prem:{t:['Quel gelato\u00a0?','Which gelato?'],s:['parfums premium +7 DH','premium flavours +7 DH'],o:[['classic','Parfum classique','Classic flavour',0],['premium','Parfum premium (pistache ou chocolat de Dubaï)','Premium flavour (pistachio or Dubai chocolate)',7]],inc:1},
+ cg:{t:['Ajouter du gelato\u00a0?','Add gelato?'],s:['sur votre crêpe, gaufre ou pancake','on your crêpe, waffle or pancake'],o:[['none','Sans gelato','No gelato',0],['gelato','+ Gelato','+ Gelato',15],['premium','+ Gelato premium (pistache, Dubaï)','+ Premium gelato (pistachio, Dubai)',25]]},
+ size:{t:['Quelle taille\u00a0?','Which size?'],s:['tarte framboise','raspberry tart'],o:[['S','Petite (S) · 20 DH','Small (S) · 20 DH',0],['L','Grande (L) · 45 DH','Large (L) · 45 DH',25]],abs:1}
+};
+const stepsFor=id=>{const r=[];if(isMilkItem(id))r.push('milk');if(isSyrItem(id))r.push('syr');if(/^l\d$/.test(id))r.push('gel');if(/^cr\d$/.test(id))r.push('cg');if(id=='d2')r.push('size');if(id=='k5'||id=='c14')r.push('prem');return r};
+const needsOpts=id=>stepsFor(id).length>0;
+const disp=f=>{const [k,v]=f.split(':');const st=LISTS[k];if(st){const m=st.o.find(x=>x[0]==v);return m?(L=='fr'?m[1]:m[2])+(m[3]&&!st.abs?' +'+m[3]+' DH':''):f}return fl(f).replace(' (+7DH)','')};
+const md=document.getElementById('mdlg');let mId=null,mSel=null,steps=[],stepI=0,picked=[],afterAdd=null;
+function openDrink(id,after){mId=id;afterAdd=after||null;steps=stepsFor(id);stepI=0;picked=[];startStep();md.showModal?md.showModal():md.setAttribute('open','')}
+const cur=()=>LISTS[steps[stepI]];
+function startStep(){mSel=cur().o[0][0];drawMilk()}
+function drawMilk(){
+ const st=cur();
+ document.getElementById('mT').textContent=pick(st.t);
+ document.getElementById('mS').textContent=idx[mId].n+' · '+pick(st.s)+(steps.length>1?(L=='fr'?` · étape ${stepI+1}/${steps.length}`:` · step ${stepI+1}/${steps.length}`):'');
+ document.getElementById('ml').innerHTML=st.o.map(m=>`<button type="button" role="radio" aria-checked="${m[0]==mSel}" data-milk="${m[0]}">${esc(L=='fr'?m[1]:m[2])}<span>${st.abs?'':(m[3]?'+'+m[3]+' DH':(st.inc?(L=='fr'?'inclus':'included'):''))}</span></button>`).join('');
+ document.getElementById('mOk').textContent=stepI<steps.length-1?(L=='fr'?'Suivant':'Next'):(L=='fr'?'Ajouter à ma commande':'Add to my order');
+ document.getElementById('mX').setAttribute('aria-label',tr('close'));
+}
+document.getElementById('ml').addEventListener('click',e=>{const b=e.target.closest('[data-milk]');if(!b)return;mSel=b.dataset.milk;drawMilk()});
+document.getElementById('mOk').onclick=()=>{const k=steps[stepI];if(!(((k=='syr'||k=='cg')&&mSel=='none')||(k=='prem'&&mSel=='classic')))picked.push(k+':'+mSel);
+ if(stepI<steps.length-1){stepI++;startStep();return}
+ md.close();addItem(mId,picked.slice());if(afterAdd)afterAdd()};
+document.getElementById('mX').onclick=()=>md.close();
+md.addEventListener('click',e=>{if(e.target===md)md.close()});
+// ---- drink suggestions after a dessert ----
+const hasDrink=()=>Object.values(cart).some(c=>c.q>0&&/^(c|t|m|s|j)\d+$/.test(c.id));
+const hasDrinkExcept=()=>hasDrink();
+const isDessert=id=>/^(d\d+|o\d+|k\d+|l\d+g?|ss\d+|cr\d+)$/.test(id);
+const SUG=[['c5','Latte',30,'6_latte'],['c6','Cappuccino',30,'6_cappuccino'],['c7','Spanish Latte',32,'6_spanish_latte'],['c11','Iced Spanish Latte',38,'6_iced_spanish_latte'],['m1','Matcha Latte',42,'7_matcha_latte'],['t1','Moroccan',20,'7_moroccan']];
+const sd=document.getElementById('sdlg');
+function openSug(fromId){
+ document.getElementById('sT').textContent=L=='fr'?'Avec une boisson\u00a0?':'Add a drink?';
+ document.getElementById('sS').textContent=(L=='fr'?'Parfait avec votre ':'Perfect with your ')+idx[fromId].n;
+ document.getElementById('sg').innerHTML=SUG.map(d=>`<div><div class="ph" style="--ar:${AR[d[3].split('_')[0]]}"><img src="photos/${d[3]}.png" alt="" loading="lazy" style="left:${LX[d[3]]??-10.56}%"></div><b>${esc(nm(d[1]))}</b><small>${d[2]} DH</small><button type="button" data-sug="${d[0]}">${tr('add')}</button></div>`).join('');
+ document.getElementById('sNo').textContent=L=='fr'?'Non merci':'No thanks';
+ document.getElementById('sX').setAttribute('aria-label',tr('close'));
+ sd.showModal?sd.showModal():sd.setAttribute('open','');
+}
+document.getElementById('sg').addEventListener('click',e=>{const b=e.target.closest('[data-sug]');if(!b)return;const id=b.dataset.sug;sd.close();if(needsOpts(id))openDrink(id);else addItem(id)});
+document.getElementById('sNo').onclick=()=>sd.close();
+document.getElementById('sX').onclick=()=>sd.close();
+sd.addEventListener('click',e=>{if(e.target===sd)sd.close()});
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-add]');if(a){const id=a.dataset.add;if(idx[id]&&idx[id].pick)openPick(id);else if(needsOpts(id))openDrink(id,isDessert(id)?()=>{if(!hasDrinkExcept())setTimeout(()=>openSug(id),350)}:null);else{addItem(id);if(isDessert(id)&&!hasDrinkExcept())setTimeout(()=>openSug(id),350)}}
+ const q=e.target.closest('[data-q]');if(q)setQ(q.dataset.q,+q.dataset.d);
+});
+const dlg=document.getElementById('ord');
+document.getElementById('openOrd').onclick=document.getElementById('obtn').onclick=()=>{drawCart();dlg.showModal?dlg.showModal():dlg.setAttribute('open','')};
+document.getElementById('closeOrd').onclick=()=>dlg.close();
+document.getElementById('done').onclick=()=>dlg.close();
+document.getElementById('clr').onclick=()=>{cart={};save();render()};
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+document.getElementById('lfr').onclick=()=>{L='fr';save();render()};
+document.getElementById('len').onclick=()=>{L='en';save();render()};
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{L=b.dataset.lang;save();render()});
+function orderText(){const ks=Object.keys(cart).filter(k=>cart[k].q>0&&idx[cart[k].id]);return ks.map(k=>{const c=cart[k];const f=c.f.length?' ('+Object.entries(c.f.map(disp).reduce((o,x)=>(o[x]=(o[x]||0)+1,o),{})).map(([x,n])=>n>1?x+' ×'+n:x).join(', ')+')':'';return '• '+c.q+' × '+idx[c.id].n+f}).join('\n')}
+function waLink(){const t=orderText();const msg=t?(L=='fr'?'Bonjour Lanora, voici ma commande :\n':'Hello Lanora, here is my order:\n')+t:(L=='fr'?'Bonjour Lanora 👋':'Hello Lanora 👋');return 'https://wa.me/212665716500?text='+encodeURIComponent(msg)}
+
+const cdl=document.getElementById('cdlg');
+document.getElementById('dcat').onclick=()=>{cdl.showModal?cdl.showModal():cdl.setAttribute('open','')};
+document.getElementById('cX').onclick=()=>cdl.close();
+cdl.addEventListener('click',e=>{if(e.target===cdl||e.target.closest('a'))cdl.close()});
+// hero video
+const hv=document.getElementById('hv'),rm=matchMedia('(prefers-reduced-motion: reduce)');let userPaused=false;
+function vstate(){const play=!userPaused&&!rm.matches&&document.body.dataset.v=='site';if(play){hv.play().catch(()=>{})}else hv.pause();document.getElementById('vplay').setAttribute('aria-label',hv.paused?(L=='fr'?'Lire la vidéo':'Play video'):(L=='fr'?'Mettre en pause':'Pause'));document.getElementById('vpi').innerHTML=hv.paused?'<path d="M8 5l11 7-11 7z" fill="currentColor"/>':'<path d="M8 5v14 M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'}
+document.getElementById('vplay').onclick=()=>{userPaused=!hv.paused;if(!userPaused&&rm.matches){hv.play().catch(()=>{});setTimeout(vstate,50);return}vstate()};
+hv.addEventListener('play',()=>setTimeout(()=>{document.getElementById('vpi').innerHTML='<path d="M8 5v14 M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'},0));
+rm.addEventListener&&rm.addEventListener('change',vstate);
+// router: #/ links · #/site[/section] · #/menu · #/menu/<id>
+let lastView='';
+function route(fromRender){
+ const h=location.hash.replace(/^#\/?/,'');const p=h.split('/');let v='links';
+ if(p[0]=='site')v='site';else if(p[0]=='menu')v='menu';else if(p[0]&&document.getElementById(p[0])){v='site';p[1]=p[0]}
+ document.body.dataset.v=v;
+ if(v=='menu'){
+  const id=M.some(c=>c.id==p[1])?p[1]:M[0].id;if(p[1]!==id){history.replaceState(null,'','#/menu/'+id)}
+  document.getElementById('mhome').hidden=!!id;document.getElementById('mcat').hidden=!id;
+  document.querySelectorAll('#cats a,#cl a').forEach(a=>{const on=a.dataset.c==id;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(id){
+   document.getElementById('menu').innerHTML=window.__SECS[id];
+   const i=M.findIndex(c=>c.id==id),pv=M[i-1],nx=M[i+1];
+   document.getElementById('pager').innerHTML=(pv?`<a href="#/menu/${pv.id}"><small>← ${tr('prev')}</small><b>${esc(pick(pv.t))}</b></a>`:'<span></span>')+(nx?`<a class="nx" href="#/menu/${nx.id}"><small>${tr('next')} →</small><b>${esc(pick(nx.t))}</b></a>`:`<a class="nx" href="#/site/birthday"><small>${tr('next')} →</small><b>${tr('bookBday')}</b></a>`);
+   const on=document.querySelector('#cats a.on');if(on){const c=on.parentNode;c.scrollTo({left:on.offsetLeft-c.clientWidth/2+on.offsetWidth/2})}
+   document.title=pick(M[i].t)+' — Lanora';
+  }else document.title=(L=='fr'?'Menu':'Menu')+' — Lanora';
+ }else document.title=v=='site'?'Lanora — Café • Gelato • Desserts, Kénitra':'Lanora — liens';
+ const key=location.hash;
+ if(!fromRender||key!==lastView){
+  if(v=='site'&&p[1]){const t=document.getElementById(p[1]);if(t)setTimeout(()=>t.scrollIntoView({block:'start'}),30)}else window.scrollTo(0,0);
+ }
+ lastView=key;vstate();
+}
+addEventListener('hashchange',()=>route(false));
+render();
+}
+</script>
+</body>
 </html>
